@@ -1,0 +1,2 @@
+#!/bin/sh
+exec node "$(dirname "$0")/../app/scripts/commit-message.js" "$1"

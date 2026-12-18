@@ -1,0 +1,11 @@
+#!/bin/sh
+set -e
+
+staged="$PWD/app/.staged"
+rm -rf "$staged"
+trap 'rm -rf "$staged"' EXIT
+git checkout-index --all --prefix="$staged/"
+
+cd "$staged/app"
+npm run --silent format:check
+npm test --silent

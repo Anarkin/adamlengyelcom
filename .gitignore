@@ -1,0 +1,7 @@
+node_modules/
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+app/.staged/
